@@ -27,16 +27,17 @@
 <details><summary>How can I listen offline?</summary><p>While connected to the internet, use the download button next to a lesson. Open the Downloads section (La soo dejiyey) to listen to saved recordings.</p></details>
 <details><summary>Why is a lesson not playing?</summary><p>Check your internet connection when streaming. If a download has failed, try downloading it again. If the problem persists, contact support with the lesson name and app version.</p></details>
 <details><summary>Do I need an account or subscription?</summary><p>No. The app is free, does not require an account, and does not include advertising.</p></details>
-<details><summary>Where do the recordings come from?</summary><p>The audio recordings and lesson catalogue are sourced from Ahlusuna.com. The catalogue reflects available recordings.</p></details>
+<details><summary>Where do the recordings come from?</summary><p>The original audio recordings and lesson catalogue are sourced from Ahlusuna.com. Current app versions deliver the recordings through Cloudflare R2 storage and a Cloudflare Worker.</p></details>
 </section>
 <section id="privacy">
 <h2>Privacy Policy</h2>
-<p class="minor">Effective 24 December 2026</p>
+<p class="minor">Effective 24 December 2026 · Updated 29 December 2026</p>
 <p>This policy explains the privacy practices of the Tafsiirka Maxamed Guuleed mobile app and this support website.</p>
 <h3>Information stored on your device</h3>
 <p>The app stores favourites, listening progress, preferences and downloaded recordings on your device. These help you use the app offline and resume listening. The app does not require an account, include advertisements, or use a dedicated in-app analytics service.</p>
-<h3>Internet requests and audio provider</h3>
-<p>When you refresh the lesson catalogue, stream audio, or download a recording, the app connects to Ahlusuna.com. Its servers receive information necessary for the connection, such as your IP address and the requested resource. The audio provider may maintain server logs under its own practices; the developer does not control those logs.</p>
+<h3>Internet requests and audio hosting</h3>
+<p>When you stream audio or download a recording in current app versions, the app connects to our audio delivery service hosted on Cloudflare Workers and R2. Cloudflare processes technical connection information, such as IP addresses and requested audio resources, as necessary to deliver and protect the service. The developer does not use this information to build user profiles, track individual listening activity, or target advertising. The audio Worker’s stored observability logs are currently disabled. Cloudflare may process or retain technical network information under its own service and security practices; see the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<p>Earlier app versions may stream or download recordings directly from Ahlusuna.com, whose servers receive the connection information required to deliver those recordings. The developer does not control that website’s server logs.</p>
 <h3>Support emails</h3>
 <p>If you choose to email us, we receive your email address and the information you include in your message. We use it to respond to your request and troubleshoot issues. Please do not send sensitive personal information.</p>
 <h3>Support website</h3>
